@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Env / secrets
+.env
+.env.*
+*.key
+
+# Virtual envs
+venv/
+.venv/
+
+# OS
+.DS_Store
+
+# Kubernetes local state
+.kube/
+
